@@ -1,2 +1,2 @@
-k8s.io/apimachinery v0.37.0 h1:Np2AbDtf8x6RDHiD8T9LbKJ9gaegeVNa8yNm5FuGKm0=
-k8s.io/apimachinery v0.37.0/go.mod h1:RN3nhprFSCxOi5Selxd7oMTXOe/c+ZbcE7Im+TS2zkE=
+k8s.io/apimachinery v0.38.0 h1:X3Uwhd8mbdR71km4PoGATRMs++/DvLC/xtwaQnyiByM=
+k8s.io/apimachinery v0.38.0/go.mod h1:wPvcYl5O5p68xGrJyLLTUHXZR3030eSB1tvwwyeZujA=
